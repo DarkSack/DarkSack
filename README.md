@@ -20,7 +20,7 @@
 
 ## 🧠 En 10 segundos
 
-Ingeniero en TIC y desarrollador **full-stack** con más de 3 años creando aplicaciones web, móviles y de escritorio **en producción**: **React / Next.js / TypeScript / Node.js + Supabase/PostgreSQL** en web, **Kotlin + Jetpack Compose** en Android, **Java** en backend y **Docker + Linux** en infraestructura. Diseño, pruebo, despliego y mantengo mis productos de punta a punta: una tienda en línea con pagos y licencias, un ecosistema de plugins en Java de 38 módulos con más de 1,500 pruebas y un VPS en producción. En paralelo soy Supervisor de operaciones CX y ventas en Teleperformance (cuenta Comcast/Xfinity, EE. UU.), con un equipo de 15 personas.
+Ingeniero en TIC y desarrollador **full-stack** con más de 3 años creando aplicaciones web, móviles y de escritorio **en producción**: **React / Next.js / TypeScript / Node.js + Supabase/PostgreSQL** en web, **Kotlin + Jetpack Compose** en Android, **Java** en backend y **Docker + Linux** en infraestructura. Diseño, pruebo, despliego y mantengo mis productos de punta a punta: una tienda en línea con pagos y licencias, un ecosistema de plugins en Java de 38 módulos con más de 1,500 pruebas y un VPS en producción. En paralelo soy Supervisor de operaciones CX y ventas en Teleperformance (cuenta Comcast/Xfinity, EE. UU.), con un equipo que varía y hoy es de 17 agentes.
 
 ---
 
@@ -155,7 +155,7 @@ Ingeniero en TIC y desarrollador **full-stack** con más de 3 años creando apli
 - Desarrollé **4 apps Android nativas** en Kotlin y Jetpack Compose con compras dentro de la app y pruebas con Robolectric.
 
 **Supervisor de Operaciones CX y Ventas** · Teleperformance (cuenta Comcast/Xfinity) · *Jun 2026 – Actualidad*
-- Lidero **15 agentes** bilingües de soporte técnico y ventas para clientes de EE. UU.
+- Lidero un equipo de agentes bilingües que varía, hoy de **17**, de soporte técnico y ventas para clientes de EE. UU.
 - Elevé el **NPS del equipo del 12&nbsp;% al 47&nbsp;%** con coaching individual basado en datos y revisión de llamadas.
 - Llevé el **cumplimiento de la meta comercial del 53&nbsp;% al 100&nbsp;%** reforzando la venta consultiva.
 
